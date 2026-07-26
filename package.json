@@ -1,0 +1,15 @@
+{
+  "name": "a2a-invoice-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A2A 1.0 invoice proposal and receipt-gated execution agent.",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js",
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

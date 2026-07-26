@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: a2a-invoice-agent
+    runtime: docker
+    healthCheckPath: /.well-known/agent-card.json
+    autoDeploy: true
+    envVars:
+      - key: BASE_PATH
+        value: /a2a
+      - key: STATE_DB_PATH
+        value: /var/data/a2a-invoice-agent.sqlite
+      - key: AI_BASE_URL
+        value: https://api.groq.com/openai/v1
+      - key: AI_MODEL
+        value: llama-3.3-70b-versatile
+      - key: AI_BATCH_SIZE
+        value: "12"
